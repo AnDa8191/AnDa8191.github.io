@@ -4,7 +4,7 @@
 
 ## Fristen
 - [Hauptuntersuchung (HU/TÜV)](https://www.womobutler.de/fristen/hauptuntersuchung-wohnmobil/): Hauptuntersuchung (HU/TÜV): alle 2 Jahre für Wohnmobil/Zugfahrzeug bis 3,5 t; alle 2 Jahre für Wohnmobil 3,5 bis 7,5 t; jährlich für Wohnmobil über 7,5 t; alle 2 Jahre für Wohnwagen.
-- [Gasprüfung G 607](https://www.womobutler.de/fristen/gaspruefung-wohnmobil/): Gasprüfung G 607: alle 2 Jahre (bei Zulassung in Deutschland). Seit 19.06.2025 wieder Pflicht, alle zwei Jahre. Datum steht im Prüfbuch, das bei jeder Fahrt mitzuführen ist. Bußgeld bei Versäumnis 15 bis 60 €.
+- [Gasprüfung G 607](https://www.womobutler.de/fristen/gaspruefung-wohnmobil/): Gasprüfung G 607: alle 2 Jahre (bei Zulassung in Deutschland). Seit 19.06.2025 wieder Pflicht, alle zwei Jahre. Termin steht auf der Prüfplakette und in der Prüfbescheinigung (G 607). Bußgeld bei Versäumnis 15 bis 60 €.
 - [§57a-Begutachtung („Pickerl“)](https://www.womobutler.de/fristen/pickerl-wohnmobil-oesterreich/): §57a-Begutachtung („Pickerl“): jährlich (bei Zulassung in Österreich). Bis 3,5 t: erstmals nach 3 Jahren, dann nach 2 Jahren, danach jährlich („3-2-1“). Über 3,5 t jährlich. Intervall anpassen.
 - [Motorfahrzeugkontrolle (MFK)](https://www.womobutler.de/fristen/mfk-wohnmobil-schweiz/): Motorfahrzeugkontrolle (MFK): alle 2 Jahre (bei Zulassung in Schweiz). Das Strassenverkehrsamt lädt schriftlich ein. Übliche Folge: nach 4, dann 3, danach alle 2 Jahre. Intervall anpassen.
 - [Gasanlage prüfen lassen](https://www.womobutler.de/fristen/gasanlage-pruefen-lassen/): Gasanlage prüfen lassen: alle 2 Jahre (bei Zulassung in Österreich, Schweiz). Empfohlen alle zwei Jahre. Genaue Vorgaben beim Fachbetrieb erfragen.
@@ -16,7 +16,7 @@
 - [Rauchmelder ersetzen](https://www.womobutler.de/fristen/rauchmelder-ersetzen/): Rauchmelder ersetzen: alle 10 Jahre. Herstelldatum steht auf der Rückseite. Lebensdauer meist zehn Jahre.
 - [CO- und Gaswarner ersetzen](https://www.womobutler.de/fristen/co-und-gaswarner-ersetzen/): CO- und Gaswarner ersetzen: alle 5 Jahre. Sensoren altern. Lebensdauer laut Hersteller, oft 5 bis 7 Jahre.
 - [Reifenalter (Austausch)](https://www.womobutler.de/fristen/reifenalter-wohnmobil/): Reifenalter (Austausch): alle 6 Jahre. DOT-Nummer auf der Reifenflanke, z. B. „2321“ = 23. Woche 2021. Empfehlung für Wohnmobile: nach 6 bis 8 Jahren tauschen.
-- [Reifen für Tempo-100-Zulassung](https://www.womobutler.de/fristen/reifen-fuer-tempo-100-zulassung/): Reifen für Tempo-100-Zulassung: alle 6 Jahre (bei Zulassung in Deutschland). Für Tempo 100 dürfen die Reifen des Wohnwagens höchstens sechs Jahre alt sein (DOT-Datum).
+- [Reifen für Tempo-100-Zulassung](https://www.womobutler.de/fristen/reifen-fuer-tempo-100-zulassung/): Reifen für Tempo-100-Zulassung: alle 6 Jahre (bei Zulassung in Deutschland). Für Tempo 100 müssen die Reifen des Wohnwagens jünger als sechs Jahre sein (DOT-Datum).
 - [Dichtigkeitsprüfung](https://www.womobutler.de/fristen/dichtigkeitspruefung-wohnmobil/): Dichtigkeitsprüfung: jährlich. Meist Bedingung der Herstellergarantie. Intervall steht im Garantieheft.
 - [Inspektion und Ölwechsel](https://www.womobutler.de/fristen/inspektion-und-oelwechsel/): Inspektion und Ölwechsel: jährlich. Laut Serviceplan des Basisfahrzeugs, oft auch nach Kilometern.
 - [Bremsflüssigkeit wechseln](https://www.womobutler.de/fristen/bremsfluessigkeit-wechseln/): Bremsflüssigkeit wechseln: alle 2 Jahre. Üblich alle zwei Jahre.
@@ -34,7 +34,7 @@
 - [Kfz-Steuer](https://www.womobutler.de/fristen/kfz-steuer/): Kfz-Steuer: jährlich (bei Zulassung in Deutschland). Fälligkeit steht im Steuerbescheid.
 - [Schutzbrief / Automobilclub](https://www.womobutler.de/fristen/schutzbrief-automobilclub/): Schutzbrief / Automobilclub: jährlich. Prüfen, ob Fahrzeuge über 3,5 t und Wohnwagen mitversichert sind.
 - [Vignette Österreich](https://www.womobutler.de/fristen/vignette-oesterreich/): Vignette Österreich: jährlich (für Reisen nach Österreich). Nur bis 3,5 t. Jahresvignette gilt vom 1.12. des Vorjahres bis 31.1. des Folgejahres. Digital oder als Klebevignette.
-- [GO-Box Österreich (Guthaben/Gültigkeit)](https://www.womobutler.de/fristen/go-box-oesterreich-guthaben-gueltigkeit/): GO-Box Österreich (Guthaben/Gültigkeit): Über 3,5 t gilt statt Vignette die fahrleistungsabhängige Maut mit GO-Box.
+- [GO-Box Österreich (Guthaben/Gültigkeit)](https://www.womobutler.de/fristen/go-box-oesterreich-guthaben-gueltigkeit/): GO-Box Österreich (Guthaben/Gültigkeit): Über 3,5 t technisch zulässige Gesamtmasse (Feld F.1) gilt statt Vignette die fahrleistungsabhängige Maut mit GO-Box.
 - [Vignette Schweiz](https://www.womobutler.de/fristen/vignette-schweiz/): Vignette Schweiz: jährlich (für Reisen nach Schweiz). Gilt vom 1.12. des Vorjahres bis 31.1. des Folgejahres. Auch der Wohnwagen braucht eine eigene Vignette.
 - [Schwerverkehrsabgabe Schweiz (PSVA)](https://www.womobutler.de/fristen/schwerverkehrsabgabe-schweiz-psva/): Schwerverkehrsabgabe Schweiz (PSVA): Über 3,5 t gilt statt Vignette die pauschale Schwerverkehrsabgabe für einen gewählten Zeitraum.
 - [Vignette Slowenien](https://www.womobutler.de/fristen/vignette-slowenien/): Vignette Slowenien: Nur digital (e-Vignette). Jahresvignette gilt ein Jahr ab Startdatum. Der Wohnwagen braucht keine eigene. Nur bis 3,5 t, darüber gilt Streckenmaut mit Box. Ablaufdatum eintragen.
