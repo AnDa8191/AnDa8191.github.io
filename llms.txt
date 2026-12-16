@@ -70,12 +70,12 @@
 ## Länderregeln für Wohnmobile
 - [Wohnmobil in Deutschland](https://www.womobutler.de/laender/wohnmobil-deutschland/): Pflichtausrüstung, Winter, Maut, Tempolimits
 - [Wohnmobil in Österreich](https://www.womobutler.de/laender/wohnmobil-oesterreich/): Pflichtausrüstung, Winter, Maut, Tempolimits
-- [Wohnmobil in Schweiz](https://www.womobutler.de/laender/wohnmobil-schweiz/): Pflichtausrüstung, Winter, Maut, Tempolimits
+- [Wohnmobil in der Schweiz](https://www.womobutler.de/laender/wohnmobil-schweiz/): Pflichtausrüstung, Winter, Maut, Tempolimits
 - [Wohnmobil in Frankreich](https://www.womobutler.de/laender/wohnmobil-frankreich/): Pflichtausrüstung, Winter, Maut, Tempolimits
 - [Wohnmobil in Italien](https://www.womobutler.de/laender/wohnmobil-italien/): Pflichtausrüstung, Winter, Maut, Tempolimits
 - [Wohnmobil in Spanien](https://www.womobutler.de/laender/wohnmobil-spanien/): Pflichtausrüstung, Winter, Maut, Tempolimits
 - [Wohnmobil in Portugal](https://www.womobutler.de/laender/wohnmobil-portugal/): Pflichtausrüstung, Winter, Maut, Tempolimits
-- [Wohnmobil in Niederlande](https://www.womobutler.de/laender/wohnmobil-niederlande/): Pflichtausrüstung, Winter, Maut, Tempolimits
+- [Wohnmobil in den Niederlande](https://www.womobutler.de/laender/wohnmobil-niederlande/): Pflichtausrüstung, Winter, Maut, Tempolimits
 - [Wohnmobil in Belgien](https://www.womobutler.de/laender/wohnmobil-belgien/): Pflichtausrüstung, Winter, Maut, Tempolimits
 - [Wohnmobil in Luxemburg](https://www.womobutler.de/laender/wohnmobil-luxemburg/): Pflichtausrüstung, Winter, Maut, Tempolimits
 - [Wohnmobil in Dänemark](https://www.womobutler.de/laender/wohnmobil-daenemark/): Pflichtausrüstung, Winter, Maut, Tempolimits
@@ -83,7 +83,7 @@
 - [Wohnmobil in Norwegen](https://www.womobutler.de/laender/wohnmobil-norwegen/): Pflichtausrüstung, Winter, Maut, Tempolimits
 - [Wohnmobil in Polen](https://www.womobutler.de/laender/wohnmobil-polen/): Pflichtausrüstung, Winter, Maut, Tempolimits
 - [Wohnmobil in Tschechien](https://www.womobutler.de/laender/wohnmobil-tschechien/): Pflichtausrüstung, Winter, Maut, Tempolimits
-- [Wohnmobil in Slowakei](https://www.womobutler.de/laender/wohnmobil-slowakei/): Pflichtausrüstung, Winter, Maut, Tempolimits
+- [Wohnmobil in der Slowakei](https://www.womobutler.de/laender/wohnmobil-slowakei/): Pflichtausrüstung, Winter, Maut, Tempolimits
 - [Wohnmobil in Ungarn](https://www.womobutler.de/laender/wohnmobil-ungarn/): Pflichtausrüstung, Winter, Maut, Tempolimits
 - [Wohnmobil in Slowenien](https://www.womobutler.de/laender/wohnmobil-slowenien/): Pflichtausrüstung, Winter, Maut, Tempolimits
 - [Wohnmobil in Kroatien](https://www.womobutler.de/laender/wohnmobil-kroatien/): Pflichtausrüstung, Winter, Maut, Tempolimits
